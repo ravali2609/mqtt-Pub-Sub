@@ -1,0 +1,30 @@
+{
+  "name": "test-mqtt",
+  "type": "module",
+  "scripts": {
+    "dev": "dotenvx run -- tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@baselime/pino-transport": "^0.1.5",
+    "@dotenvx/dotenvx": "^1.41.0",
+    "@google-cloud/dialogflow": "^7.2.0",
+    "@hono/node-server": "^1.13.8",
+    "@libsql/client": "^0.14.0",
+    "@neondatabase/serverless": "^0.10.4",
+    "amqplib": "^0.10.8",
+    "drizzle-orm": "^0.41.0",
+    "hono": "^4.7.4",
+    "mqtt": "^5.10.4",
+    "openai": "^5.20.2"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^4.12.0",
+    "@types/amqplib": "^0.10.7",
+    "@types/node": "^22.13.10",
+    "drizzle-kit": "^0.31.4",
+    "eslint": "^9.25.1",
+    "eslint-plugin-format": "^1.0.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
