@@ -16,9 +16,7 @@ mqttClient.on('message', async (topic, message) => {
 
       const replyText = await generateReply(user);
 
-      const replyJson = JSON.stringify({
-        bot: replyText,
-      });
+      const replyJson = JSON.stringify({reply: replyText});
 
       mqttClient.publish(topicOut, replyJson);
       console.log(`Replied with: ${replyJson}`);

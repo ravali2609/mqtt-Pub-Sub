@@ -37,3 +37,32 @@ export function generateReply(message: string,): string {
 //     return 'Sorry, there was an error while processing your request. Please try again later.';
 //   }
 // }
+
+
+// import axios from 'axios';
+// import dotenv from 'dotenv';
+
+// dotenv.config();
+
+// export async function generateReply(message: string): Promise<string> {
+//   try {
+//     const response = await axios.post(
+//       'https://api-inference.huggingface.co/models/facebook/blenderbot-400M-distill',
+//       { inputs: message },
+//       {
+//         headers: {
+//           Authorization: `Bearer ${process.env.HF_API_KEY}`,
+//         },
+//       }
+//     );
+
+//     // For debugging: print full response
+//     console.log(' HuggingFace Response:', response.data);
+
+//     // Return response depending on how the model replies
+//     return response.data.generated_text || " I don't know what to say.";
+//   } catch (err: any) {
+//     console.error(' AI Error:', err.response?.statusText || err.message);
+//     return " Sorry, AI failed to respond.";
+//   }
+// }
